@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Data2C/Data2C.csproj" />
+  </Folder>
+</Solution>
